@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./tail.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+</head>
+
+<body>
+    <div>
+        <img class="w-[100%] max-w-[1440px] mx-auto mb-4 hover:cursor-pointer" src="./optimize (4).webp" alt="">
+    </div>
+    <div class="bg-[#f0f0f0] rounded-[8px] flex justify-between items-center px-9 py-1.5 w-[100%] max-w-[1440px] m-auto gap-1">
+        <div>
+            <img class="hover:cursor-pointer" src="/logo-light.svg" alt="rasm">
+        </div>
+        <div class="flex gap-10">
+            <a class="text-black font-bold text-[16px] hover:text-blue-800 transition-all" href="/index.html">O'zbekiston</a>
+            <a class="text-black font-bold text-[16px] hover:text-blue-800 transition-all" href="/Jahon/jahon.html">Jahon</a>
+            <a class="text-black font-bold text-[16px] hover:text-blue-800 transition-all" href="/Iqtisodiyot/iqt.html">Iqtisodiyot</a>
+            <a class="text-black font-bold text-[16px] hover:text-blue-800 transition-all" href="/Jamiyat/jamiyat.html">Jamiyat</a>
+            <a class="text-black font-bold text-[16px] hover:text-blue-800 transition-all" href="/Sport/sp.html">Sport</a>
+            <a class="text-black font-bold text-[16px] hover:text-blue-800 transition-all" href="/Fan-texnika/ft.html">Fan-texnika</a>
+            <a class="text-black font-bold text-[16px] hover:text-blue-800 transition-all" href="/Nuqtayi nazar/nn.html">Nuqtayi nazar</a>
+            <a class="text-black font-bold text-[16px] hover:text-blue-800 transition-all" href="/Audio/audio.html">Audio</a>
+        </div>
+        <div>
+            <button class="bg-gray-100 p-4 rounded-lg hover:cursor-pointer"><i class="fa-solid fa-globe"></i>o'zbekcha</button>
+            <button class="bg-gray-100 p-4 rounded-lg hover:cursor-pointer"><i class="fa-solid fa-magnifying-glass"></i></button>
+            <button class="bg-gray-100 p-4 rounded-lg hover:cursor-pointer"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </div>
+    <div class="w-full max-w-[1440px] m-auto flex gap-11 font-bold items-center justify-center p-3 py-5 bg-gray-300 rounded-[8px]">
+        <a href="#">Ta'lim</a>
+        <a href="#">Moliya</a>
+        <a href="#">Avto</a>
+        <a href="#">Sog'lom hayot</a>
+        <a href="#">Ko'chmas mulk</a>
+        <a href="#">Ayollar dunyosi</a>
+        <a href="#">Turizm</a>
+        <a href="#">Biznes</a>
+    </div>
+    <div class="w-full max-w-[1440px] my-0 mx-auto flex flex-col gap-15 mt-7">
+        <div class="w-full bg-gray-100 px-9 py-4.5 flex items-center justify-between gap-[0px]">
+            <div class="flex items-center gap-4">
+                <img class="w-[80px] h-[80px] rounded-[8px]" src="./jUmPJig5oztNN-4_ESQCr1Qe_aLJDl38_medium (1).jpg" alt="">
+                <p class="font-bold text-[17px]">Jizzaxda gaz ta’minoti bo‘limi xodimi ushlandi</p>
+            </div>
+            <div class="flex items-center gap-8">
+                <div class="flex gap-2">
+                    <button class="hover:cursor-pointer">
+                        <i class="fa-solid fa-backward-step text-2xl"></i>
+                    </button>
+                    <button class="bg-gray-300 py-3 px-2.5 rounded-[50px] hover:cursor-pointer">
+                        <i class="fa-solid fa-play text-gray-400 text-2xl"></i>
+                    </button>
+                    <button class="hover:cursor-pointer">
+                        <i class="fa-solid fa-backward-step rotate-[180deg] text-2xl"></i>
+                    </button>
+                </div>
+                <div>
+                    <div class="flex items-center hover:cursor-pointer">
+                        <div class="bg-black w-[20px] h-[20px] rounded-[50px]"></div>
+                        <div class="w-[350px] h-[10px] bg-gray-300 rounded-br-[8px] rounded-tr-[8px]"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex items-center gap-10">
+                <div>
+                    <h1 class="text-gray-500">00:00/0:45</h1>
+                </div>
+                <div class="flex items-center hover:cursor-pointer">
+                    <div class="w-[100px] h-[7px] bg-gray-300 rounded-[8px] mr-[-30px]"></div>
+                    <div class="bg-black w-[15px] h-[15px] rounded-[50px] mr-[30px]"></div>
+                </div>
+            </div>
+        </div>
+        <div class="flex gap-25">
+            <div class="w-[1050px]">
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 mt-[-30px] hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./jUmPJig5oztNN-4_ESQCr1Qe_aLJDl38_medium (1).jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">Jizzaxda gaz ta'minoti bo'limi xodimi ushlandi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:25/22.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>2429</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./5VzlCNi8ECYZ9ndU43SNxajjPViwaOyb_medium.jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">Aholi savollariga sodda va qulay javob beradigan onlayn <br> platforma ishga tushiriladi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:25/22.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>2457</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./zOYvqxqGWlvGx832pNEVUo7YX1soOjWl_medium.jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">Buxoroda xususiy klinikada 11 yoshli bola vafot etgani <br> holati yuzasidan jinoyat ishi qo'zg'atildi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:25/22.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>2445</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./Z-PDV5wEjYLZfc8DGCT_k6RxG0pwD4wP_medium.jpeg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">Rossiyaga markaziy osiyolik migrantlar oqimi kamaygani <br> aytildi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:24/22.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>1488</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./51yTocY5NgDGadvGiRZQp1i_Hw6Pz2R7_medium.jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">Birlashgan Arab Amirliklari qonunlar yozishni sun'iy <br> intelektga topshirmoqchi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:24/22.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>1422</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./a0BwPESrHfuQeKVRzJlUWYoPOVQXGqeh_medium.jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">Putin birinchi marta Ukraina bilan to'g'ridan <br> tog'ri muzokaralar o'tkazishni taklif etdi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:24/22.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>1680</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./VXp_mXb8Aceg8ZCg2k51OajsA0wN5Txr_medium.jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">O'zbekistondan Buyuk Britaniyaga o'rik danagi mag'zi <br> eksporti yo'lga qo'yildi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:25/22.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>2429</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./emY2ZOmiqEudvr1Q47mn5wcd9J7mWdYl_medium.jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">Fitch 2025 yildagi global iqtisodiy o'sish prognozini ikki <br> foizgacha pasaytirdi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:23/22.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>916</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px] bg-" src="./fYKwBintbRjsKyFJ3_elKpzSqUoEfgih_medium.jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">Birinchi chorakda qariyb 9 milliard dollorlik <br> investitsiya o'zlashtirildi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:22/22.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>730</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./hXPFKro4N9pEomrsMFczBru8PFfyG-ZJ_medium.jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">Urgutda giyohvand modda sotgan maktab direktori 10 yilga <br> qamaldi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:07/08.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>892</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./62qhDgFmBI9mNHuVZXbDzhHPNDZspufZ_medium.jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">Sergelidagi ko'p qavatli uylarning birida yong'in chiqdi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:07/08.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>820</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./wSnRSF8A_TngDox3RBtGFWAAbSvgeZGp_medium.jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">2.1 mlrd so'mlik elektrni noqonuniy ishlatgan klinika <br> aniqlandi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:07/08.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>814</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./zMevZ-aIis_u1IXqJdsVQfjwa2n4E0An_medium.jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">Samarqandda haydovchi 25 nafar bolani Damas'ga mindirib <br> ketayotgani aniqlandi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:06/08.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>799</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./nizUHEibbXiq30Ql1iuJg1lU-ZRzpvUv_medium.jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">O'zbekiston va Vetnam o'rtasida vizasiz tartib joriy qilinishi <br> mumkin</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:05/08.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>523</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./VJ9uuA4aQ7ksqkDEvts6zkk1jRFkKGvH_medium.jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">Tramp YIning sanoat tovarlariga bojlarni olib tashlash <br> taklifini rad etdi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:05/08.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>523</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./mLoeZ4MRkK2o0TJtlYXQMTCl3JrULMh6_medium.jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">Tesla aksiyalari rekord darajada pasaydi- Bloomberg</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:05/08.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>578</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./jU8eCWh3U3bqqZd0qZEDO3DLK1VieBpg_medium.jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">Germaniyaning AQShga eksporti yangi ta'riflar tufayli 15 <br> foizga qisqaradi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:05/08.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>519</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./yC27e1F-TquODBBI-38ZieBhX8WUXhAw_medium.jpg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">Kim Chen In Shimoliy Kareyada ilk kompyuter o'yinlari <br> klubini ochib berdi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:04/08.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>517</h1>
+                    </div>
+                </div>
+                <div class="w-[1050px] flex items-center justify-between border-b border-gray-300 py-5 hover:cursor-pointer hover:text-blue-700 transition-all">
+                    <div class="flex items-center gap-5">
+                        <img class="w-[100px] h-[100px] rounded-[8px]" src="./v_xMIf2MtA12wtjmtcde6Sh8vCNGAHV9_medium.jpeg" alt="rasm">
+                        <button class="bg-gray-400 p-2 rounded-[10px]">
+                            <i class="fa-solid fa-play text-2xl text-white"></i>
+                        </button>
+                        <p class="text-[20px] font-bold">Toshkent shahrida ikki tuman yo'llarini tamirlashga 8 mlrd <br> so'm ajratdi</p>
+                    </div>
+                    <div>
+                        <h1 class="text-gray-400">16:04/08.04.2025</h1>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-sharp-duotone fa-regular fa-eye"></i>
+                        <h1>437</h1>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col w-[300px] gap-5">
+                <div>
+                    <h1 class="text-[23px] font-black mb-3">So'ngi yangiliklar</h1>
+                    <h2 class="text-[18px] font-medium hover:cursor-pointer hover:text-blue-700 transition-all">Baxmal mavsumida Antaliya: maxsus narxlar 25-avgustgacha</h2>
+                    <h3 class="text-[13px] font-bold text-gray-400">Jamiyat | 19:00/20.08.2025</h3>
+                </div>
+                <div>
+                    <h2 class="text-[18px] font-medium border-t-[1px] border-gray-200 pt-4 hover:cursor-pointer hover:text-blue-700 transition-all">Zelenskiy Trampning barcha takliflariga "yo'q" deb javob qaytardi-Rossiya tashqi ishlar vaziri</h2>
+                    <h3 class="text-[13px] font-bold text-gray-400">Jamiyat | 20:36</h3>
+                </div>
+                <div>
+                    <h2 class="text-[18px] font-medium border-t-[1px] border-gray-200 pt-4 hover:cursor-pointer hover:text-blue-700 transition-all">G'azo-shahrida rasman ocharchilik boshlandi va bu kengayib boradi-IPS hisoboti</h2>
+                    <h3 class="text-[13px] font-bold text-gray-400">Jahon | 20:31</h3>
+                </div>
+                <div>
+                    <h2 class="text-[18px] font-medium border-t-[1px] border-gray-200 pt-4 hover:cursor-pointer hover:text-blue-700 transition-all">"Bugun chegaralargina emas ko'ngillarimiz ham ochiq"-Saida Mirziyoyeva Bishkekdagi tadbirda nutq so'zladi</h2>
+                    <h3 class="text-[13px] font-bold text-gray-400">O'zbekiston | 19:55</h3>
+                </div>
+                <div>
+                    <h2 class="text-[18px] font-medium border-t-[1px] border-gray-200 pt-4 hover:cursor-pointer hover:text-blue-700 transition-all">Gipsdan dekorlar yasash-dekretda antistress va daromad manbayim</h2>
+                    <h3 class="text-[13px] font-bold text-gray-400">Ayollar dunyosi | 19:46</h3>
+                </div>
+                <div>
+                    <h2 class="text-[18px] font-medium border-t-[1px] border-gray-200 pt-4 hover:cursor-pointer hover:text-blue-700 transition-all">Shavkat Mirziyoyev Turkmanistonda bo'lib o'tgan uch davlat uchrashuvi yakunlarini yuksak baholadi</h2>
+                    <h3 class="text-[13px] font-bold text-gray-400">O'zbekiston | 19:30</h3>
+                </div>
+                <div>
+                    <h2 class="text-[18px] font-medium border-t-[1px] border-gray-200 pt-4 hover:cursor-pointer hover:text-blue-700 transition-all">Toshkentda 50 sotix yerni 4 mln dollarga sotmoqchi bo'lgan shaxslar ushlandi</h2>
+                    <h3 class="text-[13px] font-bold text-gray-400">Jamiyat | 19:29</h3>
+                </div>
+                <div>
+                    <h2 class="text-[18px] font-medium border-t-[1px] border-gray-200 pt-4 hover:cursor-pointer hover:text-blue-700 transition-all">Seoul Mun majmuasida 17 yoshli yigit kanalga cho'kib ketdi</h2>
+                    <h3 class="text-[13px] font-bold text-gray-400">O'zbekiston | 19:00</h3>
+                </div>
+                <div>
+                    <h2 class="text-[18px] font-medium border-t-[1px] border-gray-200 pt-4 hover:cursor-pointer hover:text-blue-700 transition-all">Paxtakor tumaniga hokim tayinlandi</h2>
+                    <h3 class="text-[13px] font-bold text-gray-400">O'zbekiston | 18:39</h3>
+                </div>
+                <div>
+                    <h2 class="text-[18px] font-medium border-t-[1px] border-gray-200 pt-4 hover:cursor-pointer hover:text-blue-700 transition-all">O'zbekiston, Turkmaniston va Ozarboyjon yetakchilarining uchrashuvi bo'lib o'tdi</h2>
+                    <h3 class="text-[13px] font-bold text-gray-400">O'zbekiston | 18:24</h3>
+                </div>
+                <div>
+                    <h2 class="text-[18px] font-medium border-t-[1px] border-gray-200 pt-4 hover:cursor-pointer hover:text-blue-700 transition-all">Qoraqalpog'iston Respublikasi Nukus shahrida chang bo'roni kuzatilmoqda</h2>
+                    <h3 class="text-[13px] font-bold text-gray-400">O'zbekiston | 18:23</h3>
+                </div>
+                <div>
+                    <h2 class="text-[18px] font-medium border-t-[1px] border-gray-200 pt-4 text-gray-400 hover:cursor-pointer hover:text-blue-500 transition-all">Trampning tashqi siyosati: Rossiyaga xayrixohlik, Xitoyga bosiqlik, Hindistonga bosim</h2>
+                    <h3 class="text-[13px] font-bold text-gray-200">Jahon | 18:01</h3>
+                </div>
+                <button class="text-[16px] font-bold mt-5 hover:cursor-pointer">Barcha yangiliklar</button>
+            </div>
+        </div>
+    </div>
+    <div class="w-[100%] max-w-[1450px] mx-auto my-[20px] flex flex-col gap-5 mb-[50px]">
+        <button class="w-[250px] h-[64px] rounded-4xl text-[16px] font-bold bg-[#ededed] my-[100px] mx-[400px] transition-all hover:bg-white hover:border-[1px] hover:cursor-pointer">Ko'proq yangiliklar</button>
+        <div class="flex items-center justify-between border-b-[1px] border-gray-200 pb-5">
+            <div>
+                <img class="w-[80px] h-[31px] hover:cursor-pointer" src="/logo-light.svg" alt="">
+            </div>
+            <div class="flex gap-6">
+                <a class="font-bold text-[17px] hover:text-blue-800 transition-all" href="#">Sayt haqida</a>
+                <a class="font-bold text-[17px] hover:text-blue-800 transition-all" href="#">RSS</a>
+                <a class="font-bold text-[17px] hover:text-blue-800 transition-all" href="#">Aloqa</a>
+                <a class="font-bold text-[17px] hover:text-blue-800 transition-all" href="#">Reklama</a>
+                <a class="font-bold text-[17px] hover:text-blue-800 transition-all" href="#">Kun.uz jamoasi</a>
+            </div>
+            <div class="flex gap-6">
+                <i class="text-[20px] hover:text-blue-800 hover:cursor-pointer fa-brands fa-telegram"></i>
+                <i class="text-[20px] hover:text-blue-800 hover:cursor-pointer fa-brands fa-facebook"></i>
+                <i class="text-[20px] hover:text-blue-800 hover:cursor-pointer fa-brands fa-twitter"></i>
+                <i class="text-[20px] hover:text-blue-800 hover:cursor-pointer fa-brands fa-instagram"></i>
+            </div>
+            <div class="flex gap-5">
+                <button class="flex items-center gap-1 border-[1px] px-[10px] rounded-[8px] hover:text-blue-800 transition-all hover:cursor-pointer">
+                    <i class="fa-brands fa-apple text-[35px]"></i>
+                    <div class="flex flex-col">
+                        <h3 class="text-[10px]">Download on the</h3>
+                        <h1 class="text-[18px] font-bold">App Store</h1>
+                    </div>
+                </button>
+                <button class="flex items-center gap-3 border-[1px] px-[10px] rounded-[8px] hover:text-blue-800 transition-all hover:cursor-pointer">
+                    <i class="fa-brands fa-google-play text-[30px]"></i>
+                    <div class="flex flex-col">
+                        <h3 class="text-[10px] pr-15">GET IT ON</h3>
+                        <h1 class="text-[18px] font-bold">Google Play</h1>
+                    </div>
+                </button>
+            </div>
+        </div>
+        <div class="w-[1370px] h-[80px] pr-[320px]">
+            <p class="text-[14px]">“KUN.UZ” saytida eʼlon qilingan materiallardan nusxa koʻchirish, tarqatish va boshqa shakllarda foydalanish faqat tahririyat yozma roziligi bilan amalga oshirilishi mumkin.
+                Guvohnoma: №0987. Berilgan sanasi: 22.06.2015-yil. Muassis: “WEB EXPERT” MCHJ. Tahririyat manzili: 100043, Toshkent shahri, K. Yormatov koʻchasi, 12-uy. Elektron manzil: info@kun.uz.
+                Saytda eʼlon qilinayotgan mualliflik maqolalarida keltirilgan fikrlar muallifga tegishli va ular Kun.uz tahririyati nuqtayi nazarini ifoda etmasligi mumkin.
+                Ⓣ - maqola va materiallarda qo‘yilgan mazkur belgi ularning tijorat va reklama huquqlari asosida eʼlon qilinganligini bildiradi.</p>
+        </div>
+    </div>
+</body>
+
+</html>
